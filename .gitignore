@@ -1,0 +1,12 @@
+# Godot 4
+.godot/
+*.translation
+export/*.apk
+export/*.exe
+export/*.app
+export/*.zip
+export/*.dmg
+.mono/
+data_*/
+.DS_Store
+.venv/
