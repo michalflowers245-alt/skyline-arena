@@ -6,6 +6,8 @@
 
 English summary: An offline, high-mobility FPS prototype built with Godot 4. It includes a training yard, three playable legends, weapon loadouts and bot skirmishes.
 
+本仓库与账号中的浏览器 FPS 原型 [arena-strike-fps](https://github.com/michalflowers245-alt/arena-strike-fps) 是两个独立项目：前者是 Godot 桌面游戏原型，后者是浏览器游戏。
+
 ## 目前可以做什么
 
 - 从主菜单进入机动训练场，练习移动、喷气、目标射击和基础战斗。

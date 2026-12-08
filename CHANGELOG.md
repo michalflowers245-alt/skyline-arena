@@ -7,6 +7,7 @@
 - Replaced undocumented material bitmaps with reproducible procedural PBR maps; added a standard-library generator.
 - Made the macOS launcher portable by removing an author-machine absolute path.
 - Excluded an unreferenced, unfinished scene-based autoplay harness; the supported checks remain `autoplay.gd`, `smoke_check.gd` and `ship_smoke.gd`.
+- Documented how this Godot desktop prototype differs from the account's browser-based `arena-strike-fps` project.
 - Removed the CesiumMan model containing a third-party logo and the untraced reference image from this public snapshot. Bot characters use the project's procedural fallback.
 - Excluded editor caches and the local Python virtual environment.
 - No gameplay code or export build was changed as part of this documentation and asset-cleanup release.
