@@ -11,6 +11,7 @@
 - Removed the CesiumMan model containing a third-party logo and the untraced reference image from this public snapshot. Bot characters use the project's procedural fallback.
 - Excluded editor caches and the local Python virtual environment.
 - No gameplay code or export build was changed as part of this documentation and asset-cleanup release.
+- Verified the snapshot with Godot 4.7.2 Standard on an isolated macOS arm64 copy: editor import, resource/state smoke, settings/score smoke and training-yard autoplay all passed. Autoplay still prints object/resource-in-use diagnostics at shutdown; see README for scope.
 
 ## Earlier development
 

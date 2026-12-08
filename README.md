@@ -33,6 +33,17 @@ macOS 安装 Godot 后也可以双击 `打开游戏.command` 启动。它会从�
 
     godot --path .
 
+## 验证方式
+
+在 Godot 4.7.2 Standard（macOS arm64）上，本次发布快照已完成无界面编辑器导入，并通过以下检查：
+
+    godot --headless --editor --path . --quit
+    godot --headless --path . -s res://scripts/tools/smoke_check.gd
+    godot --headless --path . -s res://scripts/tools/ship_smoke.gd
+    godot --headless --path . -s res://scripts/tools/autoplay.gd
+
+基础资源检查、计分和设置检查、训练场移动/喷气/滑铲/射击检查均通过。训练场检查退出时 Godot 还输出了对象及资源仍在使用的清理诊断；该次功能断言通过，但退出清理尚未单独定位。以上结果只代表该版本和 macOS 隔离测试副本，不代表其他系统或图形驱动已验收。
+
 ## 操作方式
 
 | 操作 | 按键 |

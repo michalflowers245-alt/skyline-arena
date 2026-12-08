@@ -1,9 +1,13 @@
-extends Node
+extends SceneTree
 
-## Optional headless sanity checks when run with:
-## godot --headless --path . -s scripts/tools/smoke_check.gd
+## Headless sanity check. Run from the repository root with:
+## godot --headless --path . -s res://scripts/tools/smoke_check.gd
 
-func _ready() -> void:
+func _initialize() -> void:
+	call_deferred("_run")
+
+
+func _run() -> void:
 	var errors: PackedStringArray = []
 	for path in [
 		"res://scenes/ui/main_menu.tscn",
@@ -17,21 +21,21 @@ func _ready() -> void:
 	]:
 		if not ResourceLoader.exists(path):
 			errors.append("Missing: %s" % path)
-	if not GameState.legends.has("striker"):
+	var game_state := root.get_node_or_null("GameState")
+	if game_state == null:
+		errors.append("GameState autoload missing")
+	elif not game_state.legends.has("striker"):
 		errors.append("GameState legends incomplete")
-	var loadout := WeaponData.make_loadout()
-	if loadout.size() != 3:
+	var weapon_data: Script = load("res://scripts/combat/weapon_data.gd")
+	if weapon_data == null:
+		errors.append("WeaponData script missing")
+	elif weapon_data.make_loadout().size() != 3:
 		errors.append("Expected 3 weapons")
 	if errors.is_empty():
 		print("SMOKE_OK skyline-arena")
-		quit_code(0)
+		quit(0)
 	else:
 		for e in errors:
 			push_error(e)
 		print("SMOKE_FAIL")
-		quit_code(1)
-
-
-func quit_code(code: int) -> void:
-	await get_tree().process_frame
-	get_tree().quit(code)
+		quit(1)
