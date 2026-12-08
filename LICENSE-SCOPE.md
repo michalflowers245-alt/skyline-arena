@@ -17,7 +17,7 @@ The generated files in `assets/textures/` are produced by `tools/generate_surfac
 | Kenney Blaster Kit 2.1 | `assets/models/guns/` | CC0-1.0. See the included `assets/models/guns/LICENSE_kenney.txt` and <https://kenney.nl/assets/blaster-kit>. |
 | Kenney City Kit (Suburban) | `assets/models/props/` | CC0-1.0. <https://kenney.nl/assets/city-kit-suburban>. |
 | Poly Haven environment HDRI | `assets/env/sky_1k.hdr` | Poly Haven publishes its assets under CC0-1.0. The original local file did not preserve the individual asset page; see <https://polyhaven.com/license>. |
-| BigSoundBank firearm recordings, processed for the game | `assets/audio/guns/` | CC0-1.0 according to the source records and BigSoundBank license page: <https://bigsoundbank.com/licenses.html>. The old local notes do not preserve an individual sound ID for each WAV; add source IDs if any sample is replaced. |
+| BigSoundBank firearm recordings, processed for the game | `assets/audio/guns/` | Project source notes identify these as CC0-1.0; BigSoundBank's provider-wide license permits copying/adaptation/commercial use for sounds marked “Free and Royalty Free”: <https://bigsoundbank.com/licenses.html>. Individual sound IDs/titles were not retained, so exact download pages and per-sound certificates cannot be matched from current records. Per-file hashes and format metadata are in [ASSET_MANIFEST.md](ASSET_MANIFEST.md). |
 
 The names above are attribution and provenance notes, not endorsements or claims of affiliation.
 

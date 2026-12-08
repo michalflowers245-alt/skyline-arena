@@ -25,8 +25,10 @@ Firearm recordings — CC0-1.0 per the local source notes and source license:
   Files: assets/audio/guns/*.wav
   These samples were trimmed and pitch-shifted for weapon differentiation.
   The local notes did not retain an individual sound ID for each WAV.
+  File hashes and the traceability limit are recorded in ASSET_MANIFEST.md.
 
 License scope and exclusions:
   See LICENSE-SCOPE.md. MIT does not cover third-party assets listed above.
+  See ASSET_MANIFEST.md for per-file identifiers and current source-license references.
   The CesiumMan sample and an untraced reference image from the local working
   copy are not included in this public snapshot.

@@ -85,7 +85,7 @@ macOS 安装 Godot 后也可以双击 `打开游戏.command` 启动。它会从�
 
 ## 许可证
 
-原创 GDScript 和项目工具使用 MIT。生成的材质贴图使用 CC0-1.0。第三方模型、HDRI 和音频保留各自许可，不由 MIT 覆盖；详情见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md) 和 [CREDITS.txt](CREDITS.txt)。
+原创 GDScript 和项目工具使用 MIT。生成的材质贴图使用 CC0-1.0。第三方模型、HDRI 和音频保留各自许可，不由 MIT 覆盖；详情见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)、[CREDITS.txt](CREDITS.txt) 和 [ASSET_MANIFEST.md](ASSET_MANIFEST.md)。
 
 ## 参考项目
 
